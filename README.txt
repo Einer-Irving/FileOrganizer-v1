@@ -27,5 +27,4 @@ COMMAND LINE (optional)
 Settings are saved in organizer_config.json next to organizer.py (created on first run).
 The Settings window edits it for you. Tab 4 ("Restore points") works like a Windows restore point:
 your previous settings are kept every time you press Save, you can make named ones, and you can go back to any of them.
-Folder paths are stored as C:/Users/[User]/... where [User] means whoever is signed in, so the settings work on any PC.
 If you have a file from an older version, copy it into this folder; new options are added automatically.
