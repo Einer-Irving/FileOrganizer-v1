@@ -1,0 +1,8 @@
+# personal settings and files made while using the program
+organizer_config.json
+organizer_config.backup.json
+restore_location.txt
+Settings Restore Points/
+sandbox/
+__pycache__/
+*.pyc
